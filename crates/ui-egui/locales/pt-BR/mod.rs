@@ -2389,7 +2389,7 @@ error_templates! {
     "unknown action `{name}`" => "ação desconhecida `{name}`",
     "unknown automation param `{name}`" => "parâmetro de automação desconhecido `{name}`",
     "unknown bus `{name}`" => "bus desconhecido `{name}`",
-    "unknown field `{k}`: an instrument's parameters go in `params` ({{id: value}}), or one at a time in mix.instrument_param" => "campo desconhecido `{k}`: os parâmetros de um instrumento vão em `params` ({{id: valor}}), ou um de cada vez em mix.instrument_param",
+    "unknown field `{k}`: an instrument's parameters go in `params` ({{id: value}}), or one at a time in mix.instrument_param" => "campo desconhecido `{k}`: os parâmetros de um instrumento vão em `params` ({{id: value}}), ou um de cada vez em mix.instrument_param",
     "unknown focus `{name}`" => "foco desconhecido `{name}`",
     "unknown fold_down `{name}` (use \"stereo\")" => "fold_down desconhecido `{name}` (use \"stereo\")",
     "unknown format" => "formato desconhecido",
